@@ -1,0 +1,6 @@
+@PMS.ProjectService.API_HostAddress = http://localhost:5023
+
+GET {{PMS.ProjectService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

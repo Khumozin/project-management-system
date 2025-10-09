@@ -1,0 +1,16 @@
+services:
+
+  project-management-service:
+    build:
+      context: .
+      dockerfile: PMS.ProjectService.API/Dockerfile
+    environment:
+      ConnectionStrings__DefaultConnection: "Server=database.server,1433;Database=${SQL_DB};User Id=${SQL_USER};Password=${SQL_PASSWORD};TrustServerCertificate=true;"
+    ports:
+      - "5002:8080"
+    networks:
+      - development
+
+networks:
+  development:
+    external: true
