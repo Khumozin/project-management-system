@@ -1,12 +1,12 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Domain", "PMS.ProjectService.Domain\PMS.ProjectService.Domain.csproj", "{F3F8BB3D-3DDB-4802-B6CF-8BE3ACF1019A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Domain", "src\Services\ProjectService\PMS.ProjectService.Domain\PMS.ProjectService.Domain.csproj", "{F3F8BB3D-3DDB-4802-B6CF-8BE3ACF1019A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Infrastructure", "PMS.ProjectService.Infrastructure\PMS.ProjectService.Infrastructure.csproj", "{A0243462-B558-4E2C-B955-930B34C4D242}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Infrastructure", "src\Services\ProjectService\PMS.ProjectService.Infrastructure\PMS.ProjectService.Infrastructure.csproj", "{A0243462-B558-4E2C-B955-930B34C4D242}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Application", "PMS.ProjectService.Application\PMS.ProjectService.Application.csproj", "{C336C30C-1DC9-42A6-946C-1B27E68087B5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Application", "src\Services\ProjectService\PMS.ProjectService.Application\PMS.ProjectService.Application.csproj", "{C336C30C-1DC9-42A6-946C-1B27E68087B5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.API", "PMS.ProjectService.API\PMS.ProjectService.API.csproj", "{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.API", "src\Services\ProjectService\PMS.ProjectService.API\PMS.ProjectService.API.csproj", "{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
