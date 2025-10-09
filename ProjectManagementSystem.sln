@@ -8,6 +8,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.Applicat
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.ProjectService.API", "src\Services\ProjectService\PMS.ProjectService.API\PMS.ProjectService.API.csproj", "{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PMS.Gateway", "src\Gateway\PMS.Gateway\PMS.Gateway.csproj", "{2ED9ACD3-D332-4293-A405-58B6C781BBEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +32,9 @@ Global
 		{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DDA6F9E4-F5CA-4366-9D9D-CCC23F4290FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ED9ACD3-D332-4293-A405-58B6C781BBEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ED9ACD3-D332-4293-A405-58B6C781BBEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ED9ACD3-D332-4293-A405-58B6C781BBEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ED9ACD3-D332-4293-A405-58B6C781BBEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -1,15 +1,26 @@
 services:
 
-  project-management-service:
+  project-service:
     build:
       context: .
-      dockerfile: PMS.ProjectService.API/Dockerfile
+      dockerfile: src/Services/ProjectService/PMS.ProjectService.API/Dockerfile
     environment:
       ConnectionStrings__DefaultConnection: "Server=database.server,1433;Database=${SQL_DB};User Id=${SQL_USER};Password=${SQL_PASSWORD};TrustServerCertificate=true;"
     ports:
       - "5002:8080"
     networks:
       - development
+        
+  gateway:
+    build:
+      context: .
+      dockerfile: src/Gateway/PMS.Gateway/Dockerfile
+    ports:
+      - "5001:8080"
+    networks:
+      - development
+    depends_on:
+      - project-service
 
 networks:
   development:
